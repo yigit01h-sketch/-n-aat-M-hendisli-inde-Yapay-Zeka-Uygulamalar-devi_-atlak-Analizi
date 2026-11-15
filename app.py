@@ -158,8 +158,7 @@ def aralik_uyarilari(meta, bilgi):
 # ===== ARAYÜZ =====
 st.set_page_config(page_title="Hasar Tahmin Aracı", layout="wide")
 st.title("Deprem Sonrası Hasar Tahmin Aracı")
-st.caption("Yiğit Hacı Arif Kütük - 2022232602
-Eğitim amaçlı sentetik veriyle eğitilmiş bir modeldir; gerçek bir hasar tespiti yerine geçmez.")
+st.caption("Yiğit Hacı Arif Kütük - 2022232602 Eğitim amaçlı sentetik veriyle eğitilmiş bir modeldir; gerçek bir hasar tespiti yerine geçmez.")
 
 try:
     model, meta = model_yukle()
